@@ -1,2 +1,6 @@
 /referencias/
 /.idea/
+
+# IDE and local tooling
+/.idea/
+/.impeccable/
